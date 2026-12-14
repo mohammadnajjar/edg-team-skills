@@ -1,0 +1,45 @@
+{
+ "version": "1.0",
+ "layout": "letterhead",
+ "lang": "en",
+ "dir": "auto",
+ "kind": "Minutes of Meeting",
+ "title": "[[Client]]: [[Meeting title]]",
+ "subtitle": "[[Meeting type, e.g. Prototype review and pilot requirements]]",
+ "client": "[[Client]]",
+ "date": "[[DD Month YYYY]]",
+ "classification": "EXTERNAL",
+ "meta": [
+  ["Meeting title", "[[Meeting title]]"],
+  ["Date", "[[Weekday, DD Month YYYY]], [[HH:MM]]-[[HH:MM]] ([[time zone]])"],
+  ["Meeting type", "[[Online (Teams) / On site]], [[purpose]]"],
+  ["Participants", "[[Client]]: [[names]]. Easy Data Group: [[names]]."],
+  ["Prepared by", "Easy Data Group"]
+ ],
+ "out": "[[Client]]_[[Meeting_title]]_MoM_[[YYMMDD]].docx",
+ "blocks": [
+  {"type": "heading", "text": "1. Purpose"},
+  {"type": "bullets", "items": ["[[Why the meeting was held, in one or two bullets.]]"]},
+
+  {"type": "heading", "text": "2. Discussion Items"},
+  {"type": "heading", "level": 2, "text": "2.1 [[Topic]]"},
+  {"type": "bullets", "items": ["[[What was shown or said.]]", ["[[Detail as a sub-bullet.]]"]]},
+  {"type": "heading", "level": 2, "text": "2.2 [[Topic]]"},
+  {"type": "bullets", "items": ["[[...]]"]},
+
+  {"type": "heading", "text": "3. Decisions and Agreed Direction"},
+  {"type": "bullets", "items": ["[[Decision exactly as agreed in the meeting.]]"]},
+
+  {"type": "heading", "text": "4. Action Items"},
+  {"type": "table", "head": ["#", "Action", "Owner", "ETA"], "widths": [0.5, 6, 2.2, 1.5], "rows": [
+   ["1", "[[Action as said]]", "[[Name or party]]", "[[date, or To be agreed]]"]
+  ]},
+
+  {"type": "heading", "text": "5. Open Points and Future Suggestions"},
+  {"type": "table", "head": ["#", "Point", "Dependency", "Status"], "widths": [0.5, 5, 2, 2], "rows": [
+   ["1", "[[Open question or suggestion]]", "[[Who it depends on]]", "[[Open / To coordinate]]"]
+  ]},
+
+  {"type": "para", "italic": true, "size": 9, "text": "Please send corrections within two business days; after that these minutes are taken as agreed."}
+ ]
+}

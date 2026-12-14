@@ -1,0 +1,29 @@
+{
+  "name": "edg-skills",
+  "owner": {
+    "name": "Mohammad Najjar (EDG)"
+  },
+  "metadata": {
+    "description": "Easy Data Group team skills: UnifyApps / MyDV delivery, and EDG work (RFP to proposal, proposal review, client minutes, timesheet)."
+  },
+  "plugins": [
+    {
+      "name": "edg-unifyapps",
+      "source": "./edg-unifyapps",
+      "version": "2.2.0",
+      "description": "Build, test against Figma, test on the phone or emulator, set up Nebula (tracking off), design automations, write DTV documents, run a delivery and release MyDV on UnifyApps."
+    },
+    {
+      "name": "edg-work",
+      "source": "./edg-work",
+      "version": "1.0.0",
+      "description": "RFP compliance matrix and branded proposal, proposal-reviewer agent, client MoM from the Meeting Assistant app, evidence-based Zoho timesheet."
+    },
+    {
+      "name": "android-emulator",
+      "source": "./edg-unifyapps/mods/android-emulator",
+      "version": "0.2.0",
+      "description": "Optional mod: /emulator opens a pane beside the chat with the Android emulator screen live."
+    }
+  ]
+}

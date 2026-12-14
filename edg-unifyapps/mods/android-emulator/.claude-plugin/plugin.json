@@ -1,0 +1,8 @@
+{
+  "name": "android-emulator",
+  "version": "0.2.0",
+  "description": "A pane beside the chat (/emulator) showing the Android emulator screen live, with taps, keys and typing sent to it",
+  "author": { "name": "Mohammad Najjar (EDG)" },
+  "license": "UNLICENSED",
+  "types": "./types/index.d.ts"
+}

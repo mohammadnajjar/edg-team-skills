@@ -1,0 +1,7 @@
+.plugin-config/
+*.local.json
+test_accounts*.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

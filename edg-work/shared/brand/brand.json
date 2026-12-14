@@ -1,0 +1,40 @@
+{
+  "name": "Easy Data Group",
+  "short": "EDG",
+  "version": "1.0",
+  "source": "Water Company D2C Last Mile client demo pack (pack 07, Nov 2026) slide shapes + film-rebrand easy-data tokens",
+  "colors": {
+    "navy":        { "hex": "010C5A", "use": "Primary. Titles, cover field, caption bars, ink on white, table headers" },
+    "red":         { "hex": "F11744", "use": "Accent only. Dots, rules, highlights, rings, exceptions. Never body text" },
+    "deep":        { "hex": "030A3F", "use": "Darker field behind navy, film side panels" },
+    "ink":         { "hex": "1B2140", "use": "Body text on light backgrounds" },
+    "mid":         { "hex": "4A5490", "use": "Secondary text, eyebrows, icons, captions" },
+    "muted_on_dark": { "hex": "AFB9EA", "use": "Eyebrows and labels on navy" },
+    "line":        { "hex": "D5DBF0", "use": "Hairlines, card borders, table rules" },
+    "tint":        { "hex": "E6EAF7", "use": "Chips, icon plates, zebra rows" },
+    "paper":       { "hex": "F4F6FC", "use": "Light slide/page field, callout boxes" },
+    "white":       { "hex": "FFFFFF", "use": "Cards, text on navy" }
+  },
+  "retired_colors": {
+    "1F3864": "old edg-* report navy (retired, use navy 010C5A)",
+    "183B56": "old PBIC proposal navy (retired, use navy 010C5A)"
+  },
+  "fonts": {
+    "office": { "latin": "Calibri", "headings": "Calibri", "complex_script": "Calibri", "note": "Set w:cs / a:cs too, or Arabic falls back to Times New Roman" },
+    "html":   { "family": "Outfit", "stack": "'Outfit', 'Segoe UI', Calibri, Arial, sans-serif", "weights": [300, 400, 500, 600], "file": "outfit-latin-wght-normal.woff2" },
+    "film":   { "family": "Outfit", "stack": "'Outfit', 'Segoe UI', Calibri, Arial, sans-serif", "file": "outfit-latin-wght-normal.woff2" }
+  },
+  "footer": "CLIENT DEMO PACK | Easy Data Group",
+  "logos": {
+    "color":       "edg_logo.png",
+    "white":       "edg_logo_white.png",
+    "mark_color":  "edg_mark.png",
+    "mark_white":  "edg_mark_white.png"
+  },
+  "office": {
+    "slide_size_in": [13.333, 7.5],
+    "page": "A4",
+    "pptx_navy_rgb": [1, 12, 90],
+    "pptx_red_rgb": [241, 23, 68]
+  }
+}

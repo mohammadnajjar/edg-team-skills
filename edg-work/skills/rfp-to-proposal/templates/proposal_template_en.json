@@ -1,0 +1,109 @@
+{
+ "version": "0.1",
+ "layout": "page",
+ "toc": true,
+ "h1_new_page": true,
+ "lang": "en",
+ "dir": "auto",
+ "kind": "Technical proposal",
+ "title": "[[Client]] [[Solution name]]",
+ "subtitle": "Response to [[RFP title and reference]]",
+ "client": "[[Client legal name]]",
+ "date": "[[DD Month YYYY]]",
+ "classification": "CONFIDENTIAL",
+ "meta": [
+  ["Prepared for", "[[Client legal name]], [[department / contact role]]"],
+  ["Prepared by", "Easy Data Group"],
+  ["Reference", "[[RFP / RFI number]]"],
+  ["Engagement type", "[[Fixed price / Time & Material / Retainer]]"],
+  ["Date", "[[DD Month YYYY]]"],
+  ["Version", "{VERSION} ([[Draft / Final]])"],
+  ["Classification", "CONFIDENTIAL"]
+ ],
+ "out": "[[Client]]_[[Solution]]_Technical_Proposal_EDG_v{VERSION}_EN.docx",
+ "blocks": [
+  {"type": "heading", "text": "1. Executive Summary"},
+  {"type": "para", "text": "[[Two or three sentences: what the client asked for, what EDG proposes, and the one outcome that matters most to them.]]"},
+  {"type": "heading", "level": 2, "text": "Our answer in numbers"},
+  {"type": "table", "head": ["Measure", "Value"], "widths": [3, 5], "rows": [
+   ["Scope", "[[n epics / n deliverables / n workstreams]]"],
+   ["Duration", "[[n weeks, phases]]"],
+   ["Team", "[[n people, roles]]"],
+   ["Go-live / first value", "[[week n]]"],
+   ["Engagement model", "[[model]]"]
+  ]},
+  {"type": "heading", "level": 2, "text": "Why this approach"},
+  {"type": "bullets", "items": [{"lead": "[[Reason]]:", "text": "[[evidence or proof point, never a claim we cannot show]]"}]},
+  {"type": "heading", "level": 2, "text": "What [[Client]] can measure"},
+  {"type": "table", "head": ["Outcome", "Measure", "Where it is seen"], "widths": [3, 3, 3], "rows": [["[[...]]", "[[...]]", "[[...]]"]]},
+
+  {"type": "heading", "text": "2. Our Understanding of the Requirements"},
+  {"type": "para", "text": "[[Restate the need in the client's words, with the RFP section numbers. Show we read it.]]"},
+  {"type": "heading", "level": 2, "text": "Who uses the solution"},
+  {"type": "table", "head": ["Persona", "What they need", "Where it is answered"], "widths": [2, 4, 2], "rows": [["[[...]]", "[[...]]", "Section [[n]]"]]},
+  {"type": "heading", "level": 2, "text": "The scope we are answering"},
+  {"type": "para", "text": "Every requirement of the RFP is mapped to a section of this proposal in Appendix A (compliance matrix)."},
+
+  {"type": "heading", "text": "3. From Today's Process to the New Solution"},
+  {"type": "table", "head": ["Step", "Today", "With the solution"], "widths": [2, 3, 3], "rows": [["[[...]]", "[[pain point]]", "[[change]]"]]},
+
+  {"type": "heading", "text": "4. Proposed Solution and Architecture"},
+  {"type": "para", "text": "[[Platform and building blocks. Name only components we will really use.]]"},
+  {"type": "table", "head": ["Layer", "Technology", "Role"], "widths": [2, 3, 4], "rows": [["[[...]]", "[[...]]", "[[...]]"]]},
+
+  {"type": "heading", "text": "5. Functional Scope"},
+  {"type": "table", "head": ["Capability", "Screens / flows", "Key acceptance criteria", "Phase"], "widths": [2, 3, 4, 1], "rows": [["[[...]]", "[[...]]", "[[...]]", "[[1]]"]]},
+
+  {"type": "heading", "text": "6. Integrations"},
+  {"type": "table", "head": ["System", "Direction", "What is exchanged", "Phase", "Status"], "widths": [2, 1.3, 4, 1, 1.5], "rows": [["[[...]]", "[[in / out]]", "[[...]]", "[[1]]", "[[confirmed / to be confirmed]]"]]},
+
+  {"type": "heading", "text": "7. Non-Functional Requirements"},
+  {"type": "table", "head": ["Category", "Requirement", "Target"], "widths": [2, 4, 2], "rows": [
+   ["Security", "[[...]]", "[[...]]"], ["Availability", "[[...]]", "[[...]]"], ["Performance", "[[...]]", "[[...]]"],
+   ["Data residency", "[[...]]", "[[...]]"], ["Accessibility and languages", "[[Arabic and English, RTL]]", "[[...]]"]
+  ]},
+
+  {"type": "heading", "text": "8. Delivery Approach, Phasing and Timeline"},
+  {"type": "para", "text": "Working calendar: [[Sunday to Thursday]]; public holidays and Ramadan hours are planned in (Appendix B)."},
+  {"type": "table", "head": ["Milestone", "Target timing", "Owner", "Evidence for acceptance"], "widths": [3, 2, 1.5, 3], "rows": [["[[...]]", "[[week n]]", "[[EDG / Client]]", "[[...]]"]]},
+  {"type": "heading", "level": 2, "text": "Acceptance and sign-off"},
+  {"type": "para", "text": "[[Review window in business days, correction window, what counts as acceptance.]]"},
+
+  {"type": "heading", "text": "9. Team, Governance and Enablement"},
+  {"type": "table", "head": ["Role", "Named person", "Location", "Dedication", "Responsibility"], "widths": [2, 2, 1.3, 1.2, 4], "rows": [["[[...]]", "[[real name, confirmed available]]", "[[...]]", "[[%]]", "[[...]]"]]},
+  {"type": "heading", "level": 2, "text": "Governance"},
+  {"type": "table", "head": ["Forum", "Cadence", "Attendees", "Purpose"], "widths": [2, 1.3, 2.5, 3.5], "rows": [["Weekly status", "Weekly", "[[...]]", "[[...]]"], ["Steering committee", "[[Monthly]]", "[[...]]", "[[...]]"]]},
+  {"type": "heading", "level": 2, "text": "Support and handover"},
+  {"type": "para", "text": "[[Support window, response times, handover pack contents, training.]]"},
+
+  {"type": "heading", "text": "10. About Easy Data Group and References"},
+  {"type": "table", "head": ["Client / sector", "Scope delivered", "Outcome", "May we name them?"], "widths": [2, 4, 3, 1.3], "rows": [["[[real project]]", "[[...]]", "[[measured result]]", "[[yes / anonymised]]"]]},
+
+  {"type": "heading", "text": "11. Assumptions, Dependencies, Exclusions and Risks"},
+  {"type": "heading", "level": 2, "text": "Client dependencies"},
+  {"type": "table", "head": ["Client input", "Needed by", "If late"], "widths": [4, 2, 3], "rows": [["[[...]]", "[[week n]]", "[[impact]]"]]},
+  {"type": "heading", "level": 2, "text": "Assumptions"},
+  {"type": "bullets", "items": ["[[...]]"]},
+  {"type": "heading", "level": 2, "text": "Exclusions"},
+  {"type": "bullets", "items": ["[[...]]"]},
+  {"type": "heading", "level": 2, "text": "Decisions and open questions"},
+  {"type": "table", "head": ["Ref", "Decision or question", "Owner", "Status", "Impact"], "widths": [0.7, 4, 1.5, 1.3, 2], "rows": [["D1", "[[...]]", "[[...]]", "Open", "[[...]]"]]},
+  {"type": "heading", "level": 2, "text": "Key risks"},
+  {"type": "table", "head": ["Risk", "Likelihood", "Impact", "Mitigation"], "widths": [3, 1.2, 1.2, 4], "rows": [["[[...]]", "[[L/M/H]]", "[[L/M/H]]", "[[...]]"]]},
+  {"type": "heading", "level": 2, "text": "Subcontractors, tools and licensing"},
+  {"type": "para", "text": "[[None, or name each partner and scope. Tools with licence, usage duration, geography and restrictions.]]"},
+
+  {"type": "heading", "text": "12. Commercial Basis"},
+  {"type": "para", "text": "[[Pricing model and where the priced BoQ is. Totals here must reconcile with the BoQ. Payment milestones.]]"},
+  {"type": "table", "head": ["Term", "EDG position"], "widths": [3, 6], "rows": [["Validity", "[[90 days]]"], ["Payment", "[[...]]"], ["Change requests", "[[...]]"]]},
+
+  {"type": "heading", "text": "Appendix A: Compliance Matrix"},
+  {"type": "table", "head": ["ID", "RFP section", "Requirement (short)", "Response", "Proposal section"], "widths": [0.8, 1.5, 5, 1.5, 1.3], "rows": [["R001", "[[...]]", "[[...]]", "Comply", "[[n]]"]]},
+
+  {"type": "heading", "text": "Appendix B: Working Calendar and Holidays"},
+  {"type": "para", "text": "[[Holidays and Ramadan inside the delivery window, with the effect on milestones.]]"},
+
+  {"type": "heading", "text": "Revision History"},
+  {"type": "table", "head": ["Version", "Date", "Changes"], "widths": [1, 1.6, 6], "rows": [["{VERSION}", "[[DD Month YYYY]]", "First draft."]]}
+ ]
+}

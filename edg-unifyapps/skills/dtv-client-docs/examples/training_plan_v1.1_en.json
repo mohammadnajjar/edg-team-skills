@@ -1,0 +1,444 @@
+{
+ "version": "1.1",
+ "layout": "page",
+ "toc": false,
+ "lang": "en",
+ "dir": "auto",
+ "kind": "Training plan",
+ "title": "DTV Admin Portal Training Plan",
+ "subtitle": "Service Offerings phase. Training for DTV IT before go-live",
+ "client": "Dhahran Techno Valley (DTV)",
+ "date": "27 November 2026",
+ "classification": "EXTERNAL",
+ "meta": [
+  [
+   "Prepared for",
+   "Dhahran Techno Valley (DTV), DTV IT"
+  ],
+  [
+   "Prepared by",
+   "Easy Data Group"
+  ],
+  [
+   "Reference",
+   "DOC-06, Jira DTVC-59"
+  ],
+  [
+   "Date",
+   "27 November 2026"
+  ],
+  [
+   "Version",
+   "{VERSION} (Final)"
+  ],
+  [
+   "Classification",
+   "EXTERNAL"
+  ]
+ ],
+ "out": "DTV_Admin_Portal_Training_Plan_Service_Offerings_v{VERSION}_EXTERNAL_EN.docx",
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "1. Purpose"
+  },
+  {
+   "type": "para",
+   "text": "This plan sets out the admin portal training for DTV IT before the go-live of the Service Offerings phase, as Jira DTVC-59 (Ref DOC-06) requires. After the session, DTV IT can run the admin portal and train other DTV staff. The content follows the DTV Admin Portal User Guide v1.1, section by section. Version 1.1 is the final issue of this plan."
+  },
+  {
+   "type": "heading",
+   "text": "2. Audience"
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "lead": "Required:",
+     "text": "DTV IT, who own the admin portal after handover. Training with the IT department is the agreed baseline."
+    },
+    {
+     "lead": "Invited by DTV:",
+     "text": "staff who use the portal day to day, for example DRL, Leasing (G&I), Venture and Marketing. DTV decides who is invited."
+    },
+    {
+     "lead": "Trainer:",
+     "text": "Easy Data Group, Abdul Rahaman Khan (admin portal)."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "3. Format"
+  },
+  {
+   "type": "kv",
+   "pairs": [
+    [
+     "Sessions",
+     "One live session of 2 hours (proposed), with 30 minutes for questions"
+    ],
+    [
+     "Delivery",
+     "Online or on site at DTV: To be agreed with DTV in this week's weekly meeting"
+    ],
+    [
+     "Date and time",
+     "To be agreed with DTV in this week's weekly meeting, before go-live"
+    ],
+    [
+     "Environment",
+     "UAT (test) admin portal, with test records only"
+    ],
+    [
+     "Language",
+     "English, with Arabic support as needed"
+    ],
+    [
+     "Style",
+     "Short demonstration of each page, then hands-on exercises by each attendee"
+    ]
+   ],
+   "key_width": 25
+  },
+  {
+   "type": "heading",
+   "text": "4. Agenda and hands-on exercises"
+  },
+  {
+   "type": "para",
+   "text": "Each block maps to a section of the user guide. Times per block are set when the session length is agreed."
+  },
+  {
+   "type": "table",
+   "head": [
+    "#",
+    "Topic",
+    "Guide section",
+    "Hands-on exercise on UAT"
+   ],
+   "widths": [
+    0.5,
+    3,
+    1.3,
+    5
+   ],
+   "rows": [
+    [
+     "1",
+     "Welcome, goals, environments (UAT and production)",
+     "1, 2",
+     "Sign in to UAT with your own account and the code from your email; sign out; use Forgot password once"
+    ],
+    [
+     "2",
+     "Layout and roles",
+     "3, 4",
+     "Collapse and expand the menu; open a details panel; sign in with a DRL, Leasing and Venture test account and check each lands on its first page (DRL requests, Space applications, Programme applications) and sees only its own pages, compared with the Admin"
+    ],
+    [
+     "3",
+     "Overview: Dashboard, Reports and Monitoring",
+     "5.1, 5.2, 5.3",
+     "Open each Dashboard card; read Connected systems; find the most requested DRL service in Reports; in Monitoring, switch between Last 24 hours and Last 7 days and read Failure rate and Uptime"
+    ],
+    [
+     "4",
+     "Requests: DRL requests",
+     "5.4",
+     "Open a test DRL order, download its design file, read whether its status comes from DRL; filter KFUPM student orders"
+    ],
+    [
+     "5",
+     "Requests: Space and Programme applications",
+     "5.5, 5.6",
+     "Move a test application from Submitted to Under review; export it; read the status history"
+    ],
+    [
+     "6",
+     "Requests: Feedback",
+     "5.7",
+     "Filter the last 7 days and export to Excel"
+    ],
+    [
+     "7",
+     "Catalogue: Spaces and Programmes",
+     "5.8, 5.9",
+     "Add a test unit and hide it from the app; edit a test programme"
+    ],
+    [
+     "8",
+     "Catalogue: Apply form builder",
+     "5.10",
+     "Add a section and two fields (one with Show only if) to a test programme form; preview it"
+    ],
+    [
+     "9",
+     "Content: Content, DRL news, Legal documents",
+     "5.11, 5.12, 5.14",
+     "Edit a test success story and disable it; add a test news item with the Hero template and preview it; create a legal document draft"
+    ],
+    [
+     "10",
+     "Content: Notifications",
+     "5.13",
+     "Write a broadcast, choose Send as, and read the audience count and the phone previews (send only to the agreed test audience)"
+    ],
+    [
+     "11",
+     "Operations: Users and roles, Audit log, Settings",
+     "5.15, 5.16, 5.17",
+     "Create a test staff account with a role; edit its details and reset its password; find these changes in the Audit log; read each Settings field, including Minimum app version, and agree who may change it"
+    ],
+    [
+     "12",
+     "Questions, open points and sign-off",
+     "6, 7",
+     "Complete the sign-off sheet"
+    ]
+   ],
+   "size": 9
+  },
+  {
+   "type": "callout",
+   "title": "Safe practice",
+   "text": "Exercises use test records on UAT only. Nobody sends a broadcast to real users, publishes real content, or deletes real records during the training.",
+   "tone": "red"
+  },
+  {
+   "type": "heading",
+   "text": "5. Prerequisites"
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "A UAT admin portal account for every attendee, created before the session, with the role the person will use: Admin, DRL, Leasing or Venture. DTV IT attendees get the Admin role.",
+    "At least one test account per role, so attendees can see the difference between roles.",
+    "Access to the work mailbox on the training day, to receive the sign-in code.",
+    "A laptop with Chrome or Edge. For an online session, the meeting link is sent with the invitation.",
+    "Test records on UAT for each exercise: DRL orders, space and programme applications, a test programme, content items and a test audience for broadcasts.",
+    "The user guide shared with attendees beforehand."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "6. What attendees receive"
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "The DTV Admin Portal User Guide v1.1 in English and Arabic (Word and PDF).",
+    "Their own UAT account to keep practising after the session.",
+    "This training plan with the exercise list, to train other DTV staff.",
+    "A recording of the session.",
+    "A list of questions and open points raised in the session, with owners and answers."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "7. Before go-live checklist"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Item",
+    "Owner",
+    "Status"
+   ],
+   "widths": [
+    5,
+    2,
+    1.5
+   ],
+   "rows": [
+    [
+     "Attendee list confirmed",
+     "DTV IT",
+     "To be confirmed by DTV IT in the weekly meeting"
+    ],
+    [
+     "Date, time and venue or link confirmed",
+     "DTV IT and EDG",
+     "To be agreed with DTV in this week's weekly meeting"
+    ],
+    [
+     "UAT accounts with roles created for all attendees",
+     "EDG",
+     "One test account per role (Admin, DRL, Leasing, Venture) exists on UAT; attendee accounts are created once the list is confirmed"
+    ],
+    [
+     "Test records prepared on UAT",
+     "EDG",
+     "Ready"
+    ],
+    [
+     "Guide shared with attendees",
+     "EDG",
+     "Ready; sent with the invitation"
+    ],
+    [
+     "Production admin accounts and roles agreed for go-live",
+     "DTV IT",
+     "To be agreed with DTV IT before the move to production"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "8. Sign-off sheet"
+  },
+  {
+   "type": "para",
+   "text": "Each attendee signs to confirm they attended the training. DTV IT signs to confirm the training was delivered before go-live."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Name",
+    "Department",
+    "Portal role",
+    "Attended",
+    "Signature",
+    "Date"
+   ],
+   "widths": [
+    2.5,
+    2,
+    1.5,
+    1.2,
+    2,
+    1.5
+   ],
+   "zebra": false,
+   "rows": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "kv",
+   "pairs": [
+    [
+     "Training delivered on",
+     ""
+    ],
+    [
+     "For DTV IT (name, signature)",
+     ""
+    ],
+    [
+     "For Easy Data Group (name, signature)",
+     ""
+    ]
+   ],
+   "key_width": 40
+  },
+  {
+   "type": "heading",
+   "text": "9. Revision history"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Version",
+    "Date",
+    "Changes"
+   ],
+   "widths": [
+    1,
+    2,
+    7
+   ],
+   "rows": [
+    [
+     "1.0",
+     "23 November 2026",
+     "First issue."
+    ],
+    [
+     "1.1",
+     "27 November 2026",
+     "Final issue. Follows the User Guide v1.1: Monitoring added to block 3; KFUPM filter, disabling content, Send as, editing staff details, resetting a staff password and the Minimum app version added to the exercises; guide section numbers updated."
+    ]
+   ]
+  }
+ ]
+}

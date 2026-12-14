@@ -1,0 +1,10 @@
+{
+  "name": "edg-work",
+  "version": "1.0.0",
+  "description": "Easy Data Group work pack: answer RFPs with a compliance matrix and a branded technical proposal, review proposals before submission (proposal-reviewer agent with tagged Word comments), write client minutes of meeting from the Meeting Assistant app or pasted notes, and build the monthly Zoho timesheet from evidence (Claude sessions, calendar, attendance).",
+  "author": {
+    "name": "Mohammad Najjar (EDG)"
+  },
+  "license": "UNLICENSED",
+  "keywords": ["edg", "rfp", "proposal", "review", "minutes", "mom", "timesheet", "zoho", "docx"]
+}

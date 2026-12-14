@@ -1,0 +1,16 @@
+# Default banned names for leak_check.py (one per line, case-insensitive, whole word).
+# Other clients, old project names, competitors and vendors that must not appear in a client file.
+# Edit freely. Lines starting with # are ignored. Pass --allow <word> to permit one for a single run.
+Gulftainer
+Momentum
+Nestle
+Nestlé
+PBIC
+Pure Beverages
+Ival
+Oska
+OutSystems
+Boomi
+FarEye
+Microsoft
+Riyadh Chamber

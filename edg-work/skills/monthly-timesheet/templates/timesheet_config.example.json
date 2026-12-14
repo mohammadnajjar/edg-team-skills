@@ -1,0 +1,41 @@
+{
+ "_help": "Copy to your work folder and edit. Patterns are regular expressions (case-insensitive). Folder rules match the Claude Code project folder name under ~/.claude/projects (the working folder path with separators replaced by '-'), meeting rules match the calendar title. First match wins.",
+ "month": "2026-11",
+ "utc_offset_hours": 4,
+ "week_start": "Sun",
+ "weekend": ["Fri", "Sat"],
+ "system": "Zoho People",
+ "meetings_source": "Outlook calendar, exported to CSV for the month (Busy events counted).",
+ "long_day_hours": 14,
+
+ "rows": [
+  {"key": "DTV", "client": "Dhahran Techno Valley", "project": "DTV project", "job": "Solution Architect"},
+  {"key": "KUDU", "client": "KUDU", "project": "Ai offer engine", "job": "Solution Architect"},
+  {"key": "STARDOC", "client": "Stabilus", "project": "STARdoc", "job": "20011 - Software development"}
+ ],
+
+ "into_row": {
+  "PBIC": "KUDU", "RIYADH": "KUDU", "GULFTAINER": "KUDU", "EDI": "KUDU"
+ },
+
+ "fill_key": "DTV",
+
+ "folder_rules": [
+  {"pattern": "DTV-Project|tmp-otp|UnifyAppsPreview", "key": "DTV"},
+  {"pattern": "KUDU", "key": "KUDU"},
+  {"pattern": "STARdoc|Stabilus", "key": "STARDOC"},
+  {"pattern": "easy-data-integration-PBIC", "key": "PBIC"},
+  {"pattern": "easy-data-integration-riyadh", "key": "RIYADH"},
+  {"pattern": "Gulftainer", "key": "GULFTAINER"},
+  {"pattern": "easy-data-integration|EDG", "key": "EDI"}
+ ],
+
+ "meeting_rules": [
+  {"pattern": "DTV|MyDV|Dhahran|unifyteam", "key": "DTV"},
+  {"pattern": "KUDU", "key": "KUDU"},
+  {"pattern": "STARdoc|Stabilus", "key": "STARDOC"},
+  {"pattern": "Gulftainer", "key": "GULFTAINER"}
+ ],
+
+ "exclude_folders": ["Desktop$", "^C--Users-[^-]+$", "meeting-assistant", "personal"]
+}
