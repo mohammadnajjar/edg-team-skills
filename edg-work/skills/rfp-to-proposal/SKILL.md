@@ -1,6 +1,6 @@
 ---
 name: rfp-to-proposal
-description: "Answer an RFP, RFI or SOW for Easy Data Group: read the tender, build the compliance matrix (every requirement with an id, its RFP section and our answer), list the clarification questions, size the team and effort per period, write the technical proposal in the EDG brand (Word + PDF, English and Arabic when asked), then have it reviewed by the proposal-reviewer agent before submission. This skill should be used when a client sends an RFP, RFI, tender, SOW, bill of quantities or request for proposal, or asks for a technical proposal, offer, response or quotation document. Triggers include: وصلنا RFP, جهز البروبوزال, رد على المناقصة, اعمل عرض فني, technical proposal, respond to this RFP, RFI response, tender response, write the proposal."
+description: "Answer an RFP, RFI or SOW for Easy Data Group: read the tender, build the compliance matrix (every requirement with an id, its RFP section and our answer), list the clarification questions, size the team and effort per period, write the technical proposal in the EDG brand (Word + PDF, English and Arabic when asked), then have it reviewed by the proposal-reviewer agent before submission. This skill should be used when a client sends an RFP, RFI, tender, SOW, bill of quantities or request for proposal, or asks for a technical proposal, offer, response or quotation document. Triggers include: technical proposal, respond to this RFP, RFI response, tender response, write the proposal."
 ---
 
 # RFP to proposal
@@ -37,8 +37,7 @@ Anything ambiguous, contradictory or missing (budget, data access, integrations,
    - Real names for the team, real references we are allowed to name, real measured results. Empty or invented is worse than missing.
    - Every number appears once at its source and is referred to elsewhere; the same deliverable must have the same quantity and date in every section.
    - No other client's name, no competitor or vendor names that the client did not mention, no internal notes.
-3. Arabic version when the RFP asks: same sections and tables, `lang: "ar"`, numbers and names checked against the English.
-4. Build:
+3. Build:
    ```powershell
    powershell -NoProfile -ExecutionPolicy Bypass -File "../../shared/scripts/build_doc.ps1" -Specs "work/spec_proposal_en.json" -OutDir "work/draft" -AllowFillIns
    ```

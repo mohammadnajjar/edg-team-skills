@@ -3,7 +3,7 @@
   Build EDG documents from JSON specs: .docx (EDG brand) + .pdf + page previews + leak check.
 
 .EXAMPLE
-  powershell -NoProfile -ExecutionPolicy Bypass -File build_doc.ps1 -Specs ".\proposal_en.json,.\proposal_ar.json" -OutDir "C:\work\Client\Final"
+  powershell -NoProfile -ExecutionPolicy Bypass -File build_doc.ps1 -Specs ".\proposal_en.json" -OutDir "C:\work\Client\Final"
 
 .NOTES
   Needs: Python 3 with python-docx, Pillow and pymupdf (pip install python-docx pillow pymupdf), and Microsoft Word.

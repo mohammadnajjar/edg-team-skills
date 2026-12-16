@@ -3,7 +3,7 @@
   Build DTV client documents from JSON specs: .docx (EDG brand) + .pdf + page previews + leak check.
 
 .EXAMPLE
-  powershell -NoProfile -ExecutionPolicy Bypass -File build_dtv_doc.ps1 -Specs .\my_doc_en.json,.\my_doc_ar.json -OutDir "C:\work\DTV\Final"
+  powershell -NoProfile -ExecutionPolicy Bypass -File build_dtv_doc.ps1 -Specs .\my_doc_en.json -OutDir "C:\work\DTV\Final"
 
 .NOTES
   Needs: Python 3 with python-docx, Pillow and pymupdf (pip install python-docx pillow pymupdf), and Microsoft Word.

@@ -1,7 +1,7 @@
 {
   "name": "edg-unifyapps",
   "version": "2.3.0",
-  "description": "EDG developer pack for building, testing and releasing the MyDV app on UnifyApps: build rules, publish and release flow, Figma parity checks, real-phone and emulator testing, Nebula (UnifyApps Headless) setup on Windows, admin portal UI standards, page and automation build notes, general automation design, a delivery playbook with lessons from every EDG UnifyApps project, Nebula privacy hardening, Confluence meeting notes, DTV document templates (EN + AR, Word + PDF), plus a tester agent, a Figma parity reviewer agent and a release checker agent, a golden-path regression skill and runner agent, and a Figma-to-UnifyApps build skill with a page-walk tester agent.",
+  "description": "EDG developer pack for building, testing and releasing the MyDV app on UnifyApps: build rules, publish and release flow, Figma parity checks, real-phone and emulator testing, Nebula (UnifyApps Headless) setup on Windows, admin portal UI standards, page and automation build notes, general automation design, a delivery playbook with lessons from every EDG UnifyApps project, Nebula privacy hardening, Confluence meeting notes, DTV document templates (Word + PDF), plus a tester agent, a Figma parity reviewer agent and a release checker agent, a golden-path regression skill and runner agent, and a Figma-to-UnifyApps build skill with a page-walk tester agent.",
   "author": {
     "name": "Mohammad Najjar (EDG)"
   },

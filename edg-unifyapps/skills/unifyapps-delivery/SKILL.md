@@ -1,6 +1,6 @@
 ---
 name: unifyapps-delivery
-description: Playbook for delivering a client demo or solution on UnifyApps with the UnifyApps Headless (Nebula) plugin, from build to live links: how to split work across builder agents, load data, wire sign-in, publish and prove each app signed out, and avoid the platform traps we already hit. Use when a project builds or changes UnifyApps apps, code apps, automations, objects or AI agents, when planning waves of work, before publishing, or when someone asks "how do we finish this on UnifyApps", "اشتغل على يونيفاي", "انشر التطبيقات", "كمل المشروع على المنصة".
+description: Playbook for delivering a client demo or solution on UnifyApps with the UnifyApps Headless (Nebula) plugin, from build to live links: how to split work across builder agents, load data, wire sign-in, publish and prove each app signed out, and avoid the platform traps we already hit. Use when a project builds or changes UnifyApps apps, code apps, automations, objects or AI agents, when planning waves of work, before publishing, or when someone asks "how do we finish this on UnifyApps".
 ---
 
 # UnifyApps delivery playbook

@@ -1,6 +1,6 @@
 ---
 name: tracker-mirror
-description: "Keep the team's tracker (Jira, a plan, meeting action items) and the shared GitHub repo saying the same thing. Mirrors tickets as GitHub issues with owner and state labels and acceptance checkboxes (safe to re-run, no duplicates), turns the action items of a meeting recap into owned issues, writes a dated sync log of what changed in the tracker (comments, status changes, closures), and closes a ticket with evidence. Use when a project has a Jira board and a shared repo, when a new batch of tickets or a meeting produced work, or when someone asks what moved since yesterday. Triggers: انسخ التيكتات على غيت هب, اعمل ايشوز من الميتنغ, سجل التحديثات من جيرا, sync Jira and GitHub, mirror tickets, meeting actions to issues, sync log, close with evidence."
+description: "Keep the team's tracker (Jira, a plan, meeting action items) and the shared GitHub repo saying the same thing. Mirrors tickets as GitHub issues with owner and state labels and acceptance checkboxes (safe to re-run, no duplicates), turns the action items of a meeting recap into owned issues, writes a dated sync log of what changed in the tracker (comments, status changes, closures), and closes a ticket with evidence. Use when a project has a Jira board and a shared repo, when a new batch of tickets or a meeting produced work, or when someone asks what moved since yesterday. Triggers: sync Jira and GitHub, mirror tickets, meeting actions to issues, sync log, close with evidence."
 ---
 
 # Tracker mirror (Jira, plan and meetings to GitHub issues)

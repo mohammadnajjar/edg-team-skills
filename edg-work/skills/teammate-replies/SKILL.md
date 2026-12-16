@@ -1,6 +1,6 @@
 ---
 name: teammate-replies
-description: "Read what a teammate answered since we last asked, in both places a team asks: the 1:1 chat on Microsoft Teams and the shared GitHub repo (issue comments and issue changes). Matches each reply to the ask it answers, marks what is answered, partly answered or still waiting, and says what to do next. Use when someone says check the lead's replies, did they answer, any replies on Teams or GitHub, or in a follow-up heartbeat. Triggers: شوف ردود (اسم), فيه رد من, هل جاوب, check replies, did <name> answer, any news on Teams or GitHub, follow up open asks."
+description: "Read what a teammate answered since we last asked, in both places a team asks: the 1:1 chat on Microsoft Teams and the shared GitHub repo (issue comments and issue changes). Matches each reply to the ask it answers, marks what is answered, partly answered or still waiting, and says what to do next. Use when someone says check the lead's replies, did they answer, any replies on Teams or GitHub, or in a follow-up heartbeat. Triggers: check replies, did <name> answer, any news on Teams or GitHub, follow up open asks."
 ---
 
 # Teammate replies (Teams and GitHub)

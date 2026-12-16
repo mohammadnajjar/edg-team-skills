@@ -35,15 +35,6 @@ LABELS = {
            "corrections": "Please send corrections within two business days; after that these minutes are taken as agreed.",
            "m_title": "Meeting title", "m_date": "Date", "m_type": "Meeting type", "m_people": "Participants",
            "m_by": "Prepared by"},
-    "ar": {"kind": "محضر اجتماع", "purpose": "1. الغرض", "discussion": "2. محاور النقاش",
-           "key_points": "نقاط رئيسية", "decisions": "3. القرارات والتوجه المتفق عليه", "actions": "4. المهام",
-           "open": "5. نقاط مفتوحة", "action_head": ["#", "المهمة", "المسؤول", "الموعد"],
-           "open_head": ["#", "النقطة", "النوع", "الحالة"], "blocker": "عائق", "question": "سؤال مفتوح",
-           "status_open": "مفتوح", "tba": "يُتفق عليه", "no_decisions": "لم تُسجَّل قرارات.",
-           "no_actions": "لم تُسجَّل مهام.", "uncertain": "غير واضح في التسجيل: ",
-           "corrections": "يرجى إرسال أي تصحيحات خلال يومي عمل، وبعدها يُعتبر هذا المحضر معتمداً.",
-           "m_title": "عنوان الاجتماع", "m_date": "التاريخ", "m_type": "نوع الاجتماع", "m_people": "الحضور",
-           "m_by": "أعدّه"},
 }
 
 
@@ -67,7 +58,6 @@ def main():
     ap.add_argument("--type", default="[[Meeting type]]")
     ap.add_argument("--tz", default="[[time zone]]")
     ap.add_argument("--edg", default="[[EDG attendees]]")
-    ap.add_argument("--lang", choices=["en", "ar"], help="default: Arabic when the analysis is mostly Arabic")
     ap.add_argument("--out", default="spec_mom.json")
     a = ap.parse_args()
     c = connect(a.db)
@@ -110,10 +100,7 @@ def main():
     people = [n for n in people if n.strip().lower() not in edg_names]
     client_people = ", ".join(people) if people else "[[names]]"
 
-    # language: Arabic when the analysis is mostly Arabic, unless --lang is given
-    sample = (j.get("summary") or "") + " ".join(ch.get("summary", "") for ch in (j.get("chapters") or []))
-    ar_share = len(re.findall(r"[؀-ۿ]", sample)) / max(1, len(re.findall(r"[A-Za-z؀-ۿ]", sample)))
-    lang = a.lang or ("ar" if ar_share > 0.5 else "en")
+    lang = "en"
     L = LABELS[lang]
 
     title = clean(m["title"]) or "[[Meeting title]]"

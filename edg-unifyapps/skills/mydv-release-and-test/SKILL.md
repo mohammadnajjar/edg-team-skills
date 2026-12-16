@@ -1,6 +1,6 @@
 ---
 name: mydv-release-and-test
-description: "Publish and release flow for the MyDV mobile app and admin portal on UnifyApps: publish and confirm saved equals published, how a fix reaches a phone (OTA update vs test APK vs store build), unique version numbers and versionCode, what Preview shows versus what guests and testers see, where to test web and admin (the /preview link), and push through our own Firebase callable. This skill should be used before and after any publish, OTA, APK or store build, and when a tester says a fix does not show on their phone or push does not arrive. Triggers include: انشر, اعمل بيلد, نزّل APK, ابعت OTA, التصليح مش مبين عند المختبرين, الإشعارات ما وصلت, publish MyDV, build an APK, store release, OTA update, fix not showing on the phone, push not arriving."
+description: "Publish and release flow for the MyDV mobile app and admin portal on UnifyApps: publish and confirm saved equals published, how a fix reaches a phone (OTA update vs test APK vs store build), unique version numbers and versionCode, what Preview shows versus what guests and testers see, where to test web and admin (the /preview link), and push through our own Firebase callable. This skill should be used before and after any publish, OTA, APK or store build, and when a tester says a fix does not show on their phone or push does not arrive. Triggers include: publish MyDV, build an APK, store release, OTA update, fix not showing on the phone, push not arriving."
 ---
 
 # MyDV: publish, release, reach the phone

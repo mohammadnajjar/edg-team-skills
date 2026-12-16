@@ -9,7 +9,7 @@
 ```
 python "%DOCX%\edg_docx.py" report.json                    # output: spec "out", else report.docx next to the JSON
 python "%DOCX%\edg_docx.py" report.json out\Report.docx --version 1.2
-python "%DOCX%\edg_docx.py" notes.md out\Notes.docx [--md-style standard|asis] [--lang ar] [--dump-json parsed.json]
+python "%DOCX%\edg_docx.py" notes.md out\Notes.docx [--md-style standard|asis] [--dump-json parsed.json]
 ```
 
 ```python
@@ -30,8 +30,7 @@ Then: PDF with `..\scripts\office_topdf.ps1`, pages with `..\scripts\render_page
 | `title`, `subtitle` | Title block; also the document title in metadata |
 | `meta` | `[[label, value], ...]` details table. In `page` layout, if absent: Prepared for (`client`), Prepared by, Date (`date`), Version |
 | `client`, `date`, `classification` | Cover details; `classification` (e.g. `EXTERNAL \| CONFIDENTIAL`) goes on the cover and into the footer |
-| `lang` | `en` (default) or `ar` (Arabic labels; the whole document right-to-left) |
-| `dir` | `ltr`, `rtl` or `auto` (each block by its first strong letter: Arabic is RTL). Default from `lang` |
+| `dir` | `ltr`, `rtl` or `auto` (each block by its first strong letter). Default `ltr` |
 | `toc` | `true` adds a contents page (TOC field, levels 1-3) after the cover |
 | `h1_new_page` | `true` starts every Heading 1 on a new page (proposal style) |
 | `header`, `footer` | Header text (default: title and version in `page` layout, none in letterhead); footer text before `Page X of Y` (default `Easy Data Group \| <classification or Confidential>`). `false`/`""` to drop |
@@ -63,15 +62,15 @@ Inline markup in every text: `**bold**`, `*italic*`, `[[fill-in]]` (printed `[fi
 | `sign` | `lines` | Closing lines kept together |
 | any block | `dir` | `rtl` / `ltr` / `auto` for that block |
 
-## Arabic and mixed documents
+## Right-to-left blocks
 
-- `lang: "ar"` makes everything RTL with Arabic labels for figure captions, page numbers and the contents heading. For a mixed document keep `lang: "en"` and use `dir: "auto"`, or `dir: "rtl"` on single blocks.
-- RTL paragraphs get `w:bidi`; their runs `w:rtl`; every run and style gets `w:rFonts w:cs="Calibri"` (no theme font, so Arabic never falls back to Times New Roman); RTL tables `w:bidiVisual`; RTL lists their own numbering with `bidi`.
+- Use `dir: "auto"` on the document, or `dir: "rtl"` on single blocks.
+- RTL paragraphs get `w:bidi`; their runs `w:rtl`; every run and style gets `w:rFonts w:cs="Calibri"` (no theme font, so complex scripts never fall back to Times New Roman); RTL tables `w:bidiVisual`; RTL lists their own numbering with `bidi`.
 - Alignment values are logical: `left` means the start edge, so it mirrors in RTL.
 
 ## Markdown
 
-Front matter (optional) between `---` lines: `title`, `subtitle`, `kind`, `version`, `lang`, `dir`, `layout`, `client`, `date`, `classification`, `header`, `footer`, `toc`, `h1_new_page`.
+Front matter (optional) between `---` lines: `title`, `subtitle`, `kind`, `version`, `dir`, `layout`, `client`, `date`, `classification`, `header`, `footer`, `toc`, `h1_new_page`.
 
 | Markdown | standard | `--md-style asis` (old `md_to_blocks`) |
 |---|---|---|
@@ -88,7 +87,7 @@ Use it when a document must keep a template's exact look (for example the as-is/
 
 - `markers`: `{key: "{{MARKER}}"}`; default `EDG_REPORT_MARKERS` (logo, kicker, title, subtitle, cover, conf, brk, h1, h2, h3, p, bullet, number, table, callout, figure, caption, spacer).
 - Blocks: the same schema (heading → `h1`..`h3`, para → `p`, bullets → `bullet`, numbered → `number`, table → `table`, kv → `cover` or `key`, callout → `callout` or `c_title`+`c_body`, figure → `figure` + `caption`, pagebreak → `brk`, spacer → `spacer`) plus `{"type": "proto", "key": k, "texts": [...]}` (fill a prototype run by run), `{"type": "raw", "key": k}` (clone as is), `{"type": "multiline", "key": k, "lines": [...]}`.
-- `replace`: `{marker: text}` in headers, footers and body. `{{HEADER_TEXT}}`, `{{FOOTER_TEXT}}`, `{{PAGE_LABEL}}`, `{{OF_LABEL}}` are filled by default. `lang: "ar"` runs the RTL pass.
+- `replace`: `{marker: text}` in headers, footers and body. `{{HEADER_TEXT}}`, `{{FOOTER_TEXT}}`, `{{PAGE_LABEL}}`, `{{OF_LABEL}}` are filled by default. `dir: "rtl"` runs the RTL pass.
 - `client_logo` + `logo_media` (`word/media/imageN.png`) swap a client-logo placeholder picture.
 - **Guard:** a template is refused unless it contains `{{markers}}`, has no comments, and names no one from `../brand/banned_default.txt`. Never point it at another client's document.
 - Markup in template mode is plain text (`**` is stripped); use `proto` with a two-run prototype for a bold lead.
@@ -104,9 +103,9 @@ Title = title + subtitle, author and last modified by `Easy Data Group`, subject
 | Test | Result |
 |---|---|
 | (a) Same JSON through old `build_edg_doc.py` and `edg_docx.py` (weekly update, session summary, project kick-off examples): heading texts, body paragraphs, bullets, tables, rows per table, last-row text | identical (`compare.py`) |
-| (b) Bilingual JSON (`dir: auto`, Arabic paragraphs, callout, bullets, numbered list, bidi table), Arabic Markdown, Arabic template mode: every Arabic paragraph `w:bidi`, every run `w:rtl` + `cs=Calibri`, Arabic tables `w:bidiVisual`, no `cstheme` in styles | 0 misses (`check_rtl.py`); PDF fonts Calibri only (no Times New Roman) |
+| (b) RTL JSON (`dir: auto`, RTL paragraphs, callout, bullets, numbered list, bidi table), RTL Markdown, RTL template mode: every RTL paragraph `w:bidi`, every run `w:rtl` + `cs=Calibri`, RTL tables `w:bidiVisual`, no `cstheme` in styles | 0 misses (`check_rtl.py`); PDF fonts Calibri only (no Times New Roman) |
 | (c) `office_topdf.ps1` on 8 documents, `render_pages.py --sheet`, pages looked at | all converted, no Word left running |
 | (d) `leak_check.py` on 9 docx + 7 pdf outputs | clean |
 | Template guard: a template naming a banned client, and a document without markers | both refused |
 
-Not covered: tracked changes and comments, footnotes, multi-column sections, landscape pages, merged table cells, images inside table cells, charts (insert them as figures), automatic heading numbers (write them in the text), TOC entries of Arabic headings in an LTR document show the number on the wrong side.
+Not covered: tracked changes and comments, footnotes, multi-column sections, landscape pages, merged table cells, images inside table cells, charts (insert them as figures), automatic heading numbers (write them in the text).

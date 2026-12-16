@@ -1,6 +1,6 @@
 ---
 name: regression-runner
-description: "Runs a project's golden-path regression on UAT after an automation was redeployed and returns one verdict table: precondition, submit, finish time, each failed check, and the evidence line to post. Read-only on everything except the golden test request itself; resets are dry runs unless the caller says apply. Use right after a redeploy in a chain of UnifyApps automations, before a UAT sign-off, or when someone asks if the main scenario still works. Triggers: شغل الريقريشن, الهيرو ران, تأكد انو السيناريو الرئيسي لسا شغال, golden run, hero run, regression after deploy."
+description: "Runs a project's golden-path regression on UAT after an automation was redeployed and returns one verdict table: precondition, submit, finish time, each failed check, and the evidence line to post. Read-only on everything except the golden test request itself; resets are dry runs unless the caller says apply. Use right after a redeploy in a chain of UnifyApps automations, before a UAT sign-off, or when someone asks if the main scenario still works. Triggers: golden run, hero run, regression after deploy."
 tools: Read, Write, Bash, Glob, Grep, Skill, ToolSearch, mcp__plugin_ua_object, mcp__plugin_ua_automation-code
 skills: [golden-path-regression, unifyapps-working-rules]
 ---

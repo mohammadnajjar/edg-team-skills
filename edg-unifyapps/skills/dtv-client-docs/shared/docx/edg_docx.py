@@ -51,9 +51,6 @@ LABELS = {
     'en': {'figure': 'Figure', 'page': 'Page', 'of': 'of', 'version': 'Version', 'contents': 'Contents',
            'prepared_for': 'Prepared for', 'prepared_by': 'Prepared by', 'date': 'Date',
            'toc_hint': 'Right-click and choose Update Field to build the contents.'},
-    'ar': {'figure': 'الشكل', 'page': 'صفحة', 'of': 'من', 'version': 'الإصدار', 'contents': 'المحتويات',
-           'prepared_for': 'مقدم إلى', 'prepared_by': 'إعداد', 'date': 'التاريخ',
-           'toc_hint': 'انقر بزر الفأرة الأيمن واختر تحديث الحقل لبناء المحتويات.'},
 }
 
 
@@ -242,9 +239,9 @@ class Report:
         self.C = self.B['c']
         self.font, self.cs_font = self.B['font'], spec.get('cs_font') or self.B['cs_font']
         self.version = str(spec.get('version') or '')
-        self.lang = 'ar' if spec.get('lang') == 'ar' else 'en'
+        self.lang = 'en'
         self.L = LABELS[self.lang]
-        self.dir = spec.get('dir') or ('rtl' if self.lang == 'ar' else 'ltr')
+        self.dir = spec.get('dir') or 'ltr'
         self.layout = spec.get('layout') or ('page' if spec.get('toc') else 'letterhead')
         self.d = Document()
         self.fig = 0
@@ -1225,11 +1222,11 @@ def build_from_template(spec, out, base_dir='.'):
     rep = {k: sub(v) for k, v in (spec.get('replace') or {}).items()}
     rep.setdefault('{{HEADER_TEXT}}', sub(spec.get('header', spec.get('title', ''))))
     rep.setdefault('{{FOOTER_TEXT}}', sub(spec.get('footer', 'Easy Data Group | Confidential')))
-    lab = LABELS['ar' if spec.get('lang') == 'ar' else 'en']
+    lab = LABELS['en']
     rep.setdefault('{{PAGE_LABEL}}', lab['page'])
     rep.setdefault('{{OF_LABEL}}', lab['of'])
     doc.replace_everywhere(rep)
-    if spec.get('lang') == 'ar' or spec.get('dir') == 'rtl':
+    if spec.get('dir') == 'rtl':
         doc.rtl(spec.get('cs_font'))
     logo = spec.get('client_logo')
     title = spec.get('title', '') + (': ' + spec['subtitle'] if spec.get('subtitle') else '')
@@ -1251,7 +1248,7 @@ def _md_widths(header, rows):
 def parse_markdown(md, style='standard'):
     """Markdown -> spec dict (same schema as JSON).
 
-    Front matter (optional, first lines between '---'): key: value (title, subtitle, kind, version, lang, dir,
+    Front matter (optional, first lines between '---'): key: value (title, subtitle, kind, version, dir,
     layout, client, date, classification, header, footer, toc, h1_new_page).
     standard: '# ' title, '## ' heading 1, '### ' heading 2, '#### ' heading 3.
     asis    : '# ' title, '## ' subtitle, '### n. x' heading 1, '### n.n x' / '#### ' heading 2 (old md_to_blocks).
@@ -1394,7 +1391,6 @@ def main(argv=None):
     ap.add_argument('out', nargs='?', help='output .docx (default: spec "out", else <input stem>.docx)')
     ap.add_argument('--version', help='overrides the spec VERSION')
     ap.add_argument('--md-style', default='standard', choices=['standard', 'asis'])
-    ap.add_argument('--lang', choices=['en', 'ar'])
     ap.add_argument('--dump-json', help='write the parsed spec (useful for Markdown) and continue')
     a = ap.parse_args(argv)
     src = Path(a.input).resolve()
@@ -1402,8 +1398,6 @@ def main(argv=None):
     spec = parse_markdown(text, a.md_style) if src.suffix.lower() in ('.md', '.markdown') else json.loads(text)
     if a.version:
         spec['version'] = a.version
-    if a.lang:
-        spec['lang'] = a.lang
     if a.dump_json:
         Path(a.dump_json).write_text(json.dumps(spec, ensure_ascii=False, indent=2), encoding='utf-8')
     out = a.out or spec.get('out') or str(src.with_suffix('.docx'))

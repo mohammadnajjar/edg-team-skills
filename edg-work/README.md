@@ -8,7 +8,7 @@ For everyone at Easy Data Group: bids, client meetings and month-end, done the s
 |---|---|
 | `rfp-to-proposal` (skill) | Reads an RFP / RFI / SOW, extracts every requirement into an Excel compliance matrix, lists clarification questions, sizes team and effort on the client's business calendar, and writes the technical proposal in the EDG brand (Word + PDF, EN / AR) from a template based on our Gulftainer and Digital Platform proposals. |
 | `proposal-reviewer` (agent) | Reviews a proposal against the RFP before submission as a second reader: coverage, numbers and dates across sections and BoQ, feasibility on the KSA calendar, named people and references, risky commitments, technical truth. Returns a copy of the Word file with comments tagged [BLOCKER] [FEASIBILITY] [FIX] [TECH] [GAP] [DECISION] and a summary. Never edits the original. |
-| `client-mom` (skill) | Client minutes of meeting (Word + PDF, EN or AR): pulled straight from the **Meeting Assistant** app's database (summary, topics, decisions, actions, open points), or from pasted notes / recap / transcript. Uncertain items become fill-ins, so nothing unchecked is sent. |
+| `client-mom` (skill) | Client minutes of meeting (Word + PDF): pulled straight from the **Meeting Assistant** app's database (summary, topics, decisions, actions, open points), or from pasted notes / recap / transcript. Uncertain items become fill-ins, so nothing unchecked is sent. |
 | `monthly-timesheet` (skill) | Monthly Zoho timesheet from evidence: Claude Code session time (only while someone was typing), calendar meetings and Zoho attendance, minute by minute, into weekly sheets ready for Zoho, with daily detail and a list of flags to confirm. |
 
 | `project-source-of-truth` (skill) | **New.** The shared `PROJECT_CONTEXT.md` and `README.md` of a project that several people and Claude sessions work in: who is who, standing rules (who sends to the client, style, confidential sources, credentials, stable ids, working week), a dated decisions table, where the latest version of each document is. Templates included. |
@@ -32,7 +32,7 @@ Installed with the whole EDG pack: see `README.md` at the top of `EDG_Team_Skill
 | "Write the technical proposal in the EDG template" |
 | "Review this proposal against the RFP before we submit" |
 | "Write the MoM of the last AKI meeting from the recording" |
-| "Turn these notes into Arabic minutes" |
+| "Turn these notes into client minutes" |
 | "Build this month's Zoho timesheet" |
 
 ## Rules

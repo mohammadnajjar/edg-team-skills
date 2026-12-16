@@ -19,7 +19,7 @@ For EDG developers building **MyDV on UnifyApps**: build rules, matching Figma, 
 | `golden-path-regression` | **New.** One fixed request through the entry automation after every redeploy, polled and diffed against an expected file (exit 0 pass, 1 logic regression, 2 error, 3 data blocks the run), with a precondition check and a dry-run-first reset of the rows the runs created. Generic diff: `scripts/golden_diff.mjs`. |
 | `figma-to-unifyapps-build` | **New.** Figma frames built into a UnifyApps web or admin app: shared shell module, path parameters, colours in one place, the list of what no-code blocks cannot match (agree it early), and the page-by-page walk that tests frame, data, actions, language, roles and console. |
 | `meeting-notes-confluence` | **New.** Meeting recap + transcript to a short Confluence meeting-note page in the DTV space (create or update, with checks). |
-| `dtv-client-docs` | **New.** DTV documents like the Admin Portal Training Plan v1.1: EN + AR spec templates, the real training plan as a worked example, the EDG Word builder, one build script for Word + PDF + page previews + leak check. |
+| `dtv-client-docs` | **New.** DTV documents like the Admin Portal Training Plan v1.1: an English spec template, the real training plan as a worked example, the EDG Word builder, one build script for Word + PDF + page previews + leak check. |
 
 | Agent | What it does |
 |---|---|
@@ -85,7 +85,7 @@ Nebula = the `ua` plugin (MCP tools, build agents, loops). It is not on a public
 | "Plan the delivery waves and the publish gate for this demo" |
 | "Does Nebula track my sessions? Switch it off" |
 | "Add this meeting to Confluence" + recap |
-| "Write a DTV document like the training plan, in English and Arabic" |
+| "Write a DTV document like the training plan" |
 | "Make version 1.2 of the user guide" |
 | "This block shows in the builder but not on the phone" |
 

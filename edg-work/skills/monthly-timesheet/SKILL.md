@@ -1,6 +1,6 @@
 ---
 name: monthly-timesheet
-description: "Build the monthly Zoho timesheet from evidence instead of memory: Claude Code session times per project (only time when a person was typing), calendar meetings, and optional Zoho attendance, allocated minute by minute to the Zoho rows (client, project, job), with weekly sheets ready to type into Zoho, daily detail, the evidence and a list of flags to confirm. This skill should be used at month end or week end, or when someone asks how many hours went to a project. Triggers include: اعمل التايم شيت, الساعات لهالشهر, عبي زوهو, timesheet, fill Zoho, hours per project, monthly hours."
+description: "Build the monthly Zoho timesheet from evidence instead of memory: Claude Code session times per project (only time when a person was typing), calendar meetings, and optional Zoho attendance, allocated minute by minute to the Zoho rows (client, project, job), with weekly sheets ready to type into Zoho, daily detail, the evidence and a list of flags to confirm. This skill should be used at month end or week end, or when someone asks how many hours went to a project. Triggers include: timesheet, fill Zoho, hours per project, monthly hours."
 ---
 
 # Monthly timesheet from evidence

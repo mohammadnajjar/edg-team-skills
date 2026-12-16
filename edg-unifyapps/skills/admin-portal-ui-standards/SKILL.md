@@ -1,6 +1,6 @@
 ---
 name: admin-portal-ui-standards
-description: "UI and build standards for the MyDV admin portal on UnifyApps: full window height with no white gaps, compact top bar, pinned navy sidebar with a collapse button, no sideways scrolling, one left and right edge per page, page-by-page audit on the /preview link before stopping, role-based page access (Admin, DRL, Leasing, Venture, Marketing planned) and the audit log. This skill should be used when building, fixing or reviewing any admin portal page, menu or role, and before asking to publish the admin portal. Triggers include: الأدمن بورتال, صفحة الأدمن, في فراغ أبيض, السايدبار, الصلاحيات بالأدمن, admin portal, admin page layout, white gap, sidebar, admin roles, page permissions."
+description: "UI and build standards for the MyDV admin portal on UnifyApps: full window height with no white gaps, compact top bar, pinned navy sidebar with a collapse button, no sideways scrolling, one left and right edge per page, page-by-page audit on the /preview link before stopping, role-based page access (Admin, DRL, Leasing, Venture, Marketing planned) and the audit log. This skill should be used when building, fixing or reviewing any admin portal page, menu or role, and before asking to publish the admin portal. Triggers include: admin portal, admin page layout, white gap, sidebar, admin roles, page permissions."
 ---
 
 # Admin portal UI standards

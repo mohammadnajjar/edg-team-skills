@@ -26,9 +26,9 @@ async (page) => {
     log.push(r.status() + ' ' + b); } });
   await page.goto('https://<APP-ID>-edi.tensor-prod.unifyapps.com/login');
   await page.waitForTimeout(10000);
-  await page.getByRole('textbox', { name: /email|البريد/i }).first().fill('probe.signedout@example.invalid');
-  await page.getByRole('textbox', { name: /password|كلمة المرور/i }).first().fill('not-a-real-password');
-  await page.getByRole('textbox', { name: /password|كلمة المرور/i }).first().press('Enter');
+  await page.getByRole('textbox', { name: /email/i }).first().fill('probe.signedout@example.invalid');
+  await page.getByRole('textbox', { name: /password/i }).first().fill('not-a-real-password');
+  await page.getByRole('textbox', { name: /password/i }).first().press('Enter');
   await page.waitForTimeout(8000);
   return log.slice(-2);
 }

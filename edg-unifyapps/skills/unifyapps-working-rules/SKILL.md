@@ -1,6 +1,6 @@
 ---
 name: unifyapps-working-rules
-description: "Build rules every EDG developer follows when working on the MyDV app and admin portal on UnifyApps. This skill should be used at the start of any UnifyApps build, fix, publish, store build or Jira reply on MyDV: UAT only, production never without a direct ask, draft vs publish and the saved-equals-published check, one version number per build, no secrets in code, chat or tickets, one Jira comment per reply round with screenshot or video evidence, and no platform internals in replies the client can see. Triggers include: قواعد الشغل على يونيفاي, قبل ما انشر, قبل ما رد عالجيرا, شو القواعد, working rules, before I publish, before I reply on Jira, can I touch prod, UnifyApps rules."
+description: "Build rules every EDG developer follows when working on the MyDV app and admin portal on UnifyApps. This skill should be used at the start of any UnifyApps build, fix, publish, store build or Jira reply on MyDV: UAT only, production never without a direct ask, draft vs publish and the saved-equals-published check, one version number per build, no secrets in code, chat or tickets, one Jira comment per reply round with screenshot or video evidence, and no platform internals in replies the client can see. Triggers include: working rules, before I publish, before I reply on Jira, can I touch prod, UnifyApps rules."
 ---
 
 # UnifyApps working rules (MyDV)

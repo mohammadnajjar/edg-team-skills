@@ -1,6 +1,6 @@
 ---
 name: figma-to-unifyapps-build
-description: "Build a Figma design into a UnifyApps no-code app and prove it matches, page by page: read the frames, plan one shared shell (sidebar module, header, layout), put colours and shadows where the platform lets you, bind each page to real objects and automations, then walk every page in the browser against its frame and against its acceptance criteria. Lists what no-code blocks cannot match so it is agreed with the client before it is promised. Use when a project has Figma screens to build on UnifyApps (web or admin), when a design changed, or before a demo or UAT. Triggers: ابني التصميم من فيغما على يونيفاي, طابق الصفحات مع الفيغما, اختبر الصفحات, build the Figma on UnifyApps, match the design, page walk, design parity on a no-code app."
+description: "Build a Figma design into a UnifyApps no-code app and prove it matches, page by page: read the frames, plan one shared shell (sidebar module, header, layout), put colours and shadows where the platform lets you, bind each page to real objects and automations, then walk every page in the browser against its frame and against its acceptance criteria. Lists what no-code blocks cannot match so it is agreed with the client before it is promised. Use when a project has Figma screens to build on UnifyApps (web or admin), when a design changed, or before a demo or UAT. Triggers: build the Figma on UnifyApps, match the design, page walk, design parity on a no-code app."
 ---
 
 # Figma to UnifyApps: build, match, test

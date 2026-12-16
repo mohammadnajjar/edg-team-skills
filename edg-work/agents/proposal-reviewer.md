@@ -1,6 +1,6 @@
 ---
 name: proposal-reviewer
-description: "Reviews an Easy Data Group proposal (technical proposal, RFP / RFI response, SOW answer, offer) against the client's RFP before it is submitted, as a reviewer who did not write it. Checks every requirement is answered, numbers and dates agree across sections and with the BoQ, the plan is feasible on the client's business calendar, named people and references are real, commitments are safe, and the technical claims are true. Returns a COPY of the Word file with comments tagged [BLOCKER] [FEASIBILITY] [FIX] [TECH] [GAP] [DECISION], led by a review summary comment, plus the same findings as a short list. Never edits the proposal text. Use before every submission, or when asked to review / check / راجع the proposal."
+description: "Reviews an Easy Data Group proposal (technical proposal, RFP / RFI response, SOW answer, offer) against the client's RFP before it is submitted, as a reviewer who did not write it. Checks every requirement is answered, numbers and dates agree across sections and with the BoQ, the plan is feasible on the client's business calendar, named people and references are real, commitments are safe, and the technical claims are true. Returns a COPY of the Word file with comments tagged [BLOCKER] [FEASIBILITY] [FIX] [TECH] [GAP] [DECISION], led by a review summary comment, plus the same findings as a short list. Never edits the proposal text. Use before every submission, or when asked to review or check the proposal."
 tools: Read, Write, Bash, Glob, Grep
 ---
 

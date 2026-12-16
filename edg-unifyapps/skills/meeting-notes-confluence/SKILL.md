@@ -1,6 +1,6 @@
 ---
 name: meeting-notes-confluence
-description: Use when the user pastes a meeting recap, action items, discussion points and/or a transcript (Teams, Read AI, Fathom) and wants meeting notes written as Confluence-ready markdown and uploaded as a meeting note page. Default target is the DTV Mobile Application space (DTVM) on easy-data-integration.atlassian.net. Triggers include "سجل الميتنغ", "ارفع الميتنغ على الكونفلونس", "meeting notes", "add the meeting to Confluence".
+description: Use when the user pastes a meeting recap, action items, discussion points and/or a transcript (Teams, Read AI, Fathom) and wants meeting notes written as Confluence-ready markdown and uploaded as a meeting note page. Default target is the DTV Mobile Application space (DTVM) on easy-data-integration.atlassian.net. Triggers include "meeting notes", "add the meeting to Confluence".
 ---
 
 # Meeting Notes → Confluence
