@@ -2,9 +2,7 @@
 
 Everything the Easy Data Group team uses with Claude Code, in one folder. Internal to EDG.
 
-كل سكيلز فريق Easy Data Group بملف واحد: شغل يونيفاي و MyDV، تركيب نيبولا بخصوصية، مستندات DTV، الرد على المناقصات ومراجعة العروض، محاضر الاجتماعات، والتايم شيت.
-
-## What's inside / شو فيها
+## What's inside
 
 | Folder | Plugin | For |
 |---|---|---|
@@ -13,7 +11,7 @@ Everything the Easy Data Group team uses with Claude Code, in one folder. Intern
 | `edg-unifyapps/mods/android-emulator/` | `android-emulator` (optional) | `/emulator` pane with the Android emulator screen live |
 | `kit/nebula-windows-kit.zip` | (installer, not a plugin) | Nebula (UnifyApps Headless) 3.65.1 for Windows with the fixes and the privacy script. Only for people who build on UnifyApps |
 
-## Install / تركيب
+## Install
 
 1. If you installed an older EDG pack, remove it first (only the ones you have):
    ```
@@ -33,9 +31,9 @@ Everything the Easy Data Group team uses with Claude Code, in one folder. Intern
 5. UnifyApps builders: set up Nebula from `kit\nebula-windows-kit.zip` (steps in `edg-unifyapps/README.md`, "Set up Nebula"). The installer switches Nebula's tracking off; then turn Nebula on only in your project folders.
 6. Update later: replace the folder, then `/plugin marketplace update edg-skills`.
 
-**Needs / المتطلبات:** Python 3 with `pip install python-docx pymupdf openpyxl pillow markdown`; Microsoft Word (PDF export). UnifyApps work also needs Node.js LTS, Git, Android platform-tools (`adb`), the Figma MCP, and your EDG work browser profile.
+**Needs:** Python 3 with `pip install python-docx pymupdf openpyxl pillow markdown`; Microsoft Word (PDF export). UnifyApps work also needs Node.js LTS, Git, Android platform-tools (`adb`), the Figma MCP, and your EDG work browser profile.
 
-## Safety / الأمان
+## Safety
 - Internal only: never share this pack or quote its lessons to a client (they name past EDG clients).
 - No passwords, keys, tokens or test accounts in this pack, in chat, specs, documents or the timesheet.
 - Nebula loads only in UnifyApps project folders, with its usage tracker and telemetry off on every laptop.

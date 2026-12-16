@@ -2,9 +2,7 @@
 
 For everyone at Easy Data Group: bids, client meetings and month-end, done the same way every time. Internal to EDG.
 
-لكل فريق Easy Data Group: الرد على المناقصات، مراجعة العروض قبل الإرسال، محاضر اجتماعات العملاء، والتايم شيت الشهري.
-
-## What's inside / شو فيها
+## What's inside
 
 | Skill / agent | What it does |
 |---|---|
@@ -20,24 +18,24 @@ For everyone at Easy Data Group: bids, client meetings and month-end, done the s
 
 Shared tools (`shared/`): the EDG Word builder and brand, `build_doc.ps1` (Word + PDF + page previews + leak check), `doc_text.py` (read any docx/pdf/xlsx in order), `add_word_comments.py` (review comments into a copy), `leak_check.py`.
 
-## Install / تركيب
+## Install
 
 Installed with the whole EDG pack: see `README.md` at the top of `EDG_Team_Skills`.
 
-**Needs / المتطلبات:** Python 3 with `pip install python-docx pymupdf openpyxl pillow`; Microsoft Word (PDF export); for `client-mom` from recordings, the Meeting Assistant app on the same laptop.
+**Needs:** Python 3 with `pip install python-docx pymupdf openpyxl pillow`; Microsoft Word (PDF export); for `client-mom` from recordings, the Meeting Assistant app on the same laptop.
 
-## Example prompts / أمثلة
+## Example prompts
 
-| عربي | English |
-|---|---|
-| "وصلنا RFP من العميل، جهزلي مصفوفة المتطلبات والأسئلة" + file | "Here is the RFP: build the compliance matrix and the clarification questions" |
-| "اكتب العرض الفني على قالب EDG" | "Write the technical proposal in the EDG template" |
-| "راجع البروبوزال قبل ما نبعته" + docx + RFP | "Review this proposal against the RFP before we submit" |
-| "اكتب محضر آخر ميتنغ مع AKI" | "Write the MoM of the last AKI meeting from the recording" |
-| "حوّل هالملاحظات لمحضر اجتماع بالعربي" + notes | "Turn these notes into Arabic minutes" |
-| "اعمل تايم شيت هالشهر" | "Build this month's Zoho timesheet" |
+| Example prompt |
+|---|
+| "Here is the RFP: build the compliance matrix and the clarification questions" |
+| "Write the technical proposal in the EDG template" |
+| "Review this proposal against the RFP before we submit" |
+| "Write the MoM of the last AKI meeting from the recording" |
+| "Turn these notes into Arabic minutes" |
+| "Build this month's Zoho timesheet" |
 
-## Rules / قواعد
+## Rules
 - Client files (proposals, minutes) never carry another client's name, internal notes or `[[fill-ins]]`: the build refuses fill-ins and runs the leak check.
 - Proposals: real named people, real references we may name, numbers that reconcile with the BoQ, no firm promises on outcomes the client controls.
 - Minutes: only what was said and agreed; owners and dates only as said.

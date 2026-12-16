@@ -2,9 +2,7 @@
 
 For EDG developers building **MyDV on UnifyApps**: build rules, matching Figma, testing on the phone and emulator, Nebula setup, publishing and releases. Internal to EDG.
 
-للمطورين بفريق EDG اللي بيبنوا MyDV على UnifyApps: قواعد البناء، المطابقة مع الفيغما، التجربة عالموبايل والإيميوليتر، تركيب نيبولا، النشر والإصدارات.
-
-## What's inside / شو فيها
+## What's inside
 
 | Skill | What it does |
 |---|---|
@@ -38,13 +36,13 @@ All five agents use the Nebula (`ua`) tools for reading when they are connected,
 |---|---|
 | `android-emulator` | `/emulator` opens a pane beside the chat with the emulator screen live: Start, Back, Home, Apps, Scroll, Type, a button per on-screen element. |
 
-## Install / تركيب
+## Install
 
 Installed with the whole EDG pack: see `README.md` at the top of `EDG_Team_Skills`.
 
-**Needs / المتطلبات:** Android platform-tools (`adb`) and a phone with USB debugging; Python 3 with `pip install pillow markdown python-docx pymupdf` (side-by-side images, Confluence pages, DTV documents); Microsoft Word (PDF export); the Figma MCP signed in (or exported PNGs); your EDG work browser profile signed in to UnifyApps, Jira and Figma (check the signed-in account).
+**Needs:** Android platform-tools (`adb`) and a phone with USB debugging; Python 3 with `pip install pillow markdown python-docx pymupdf` (side-by-side images, Confluence pages, DTV documents); Microsoft Word (PDF export); the Figma MCP signed in (or exported PNGs); your EDG work browser profile signed in to UnifyApps, Jira and Figma (check the signed-in account).
 
-## Emulator pane / شاشة الإيميوليتر (optional)
+## Emulator pane (optional)
 
 1. Android Studio > Device Manager > create an AVD (recent Pixel, Google Play image).
 2. Copy the helper script to its fixed place (PowerShell):
@@ -56,7 +54,7 @@ Installed with the whole EDG pack: see `README.md` at the top of `EDG_Team_Skill
 3. `/plugin install android-emulator@edg-skills`, restart, then type `/emulator`.
 4. In the Claude desktop app the pane draws a real screenshot only in a **local** session (New session > This computer). In the terminal it is a low-resolution picture. Details: `mods\android-emulator\README.md`.
 
-## Set up Nebula (UnifyApps Headless) / تركيب نيبولا
+## Set up Nebula (UnifyApps Headless)
 
 Nebula = the `ua` plugin (MCP tools, build agents, loops). It is not on a public marketplace: the Windows kit is **inside this pack**, `EDG_Team_Skills\kit\nebula-windows-kit.zip` (plugin 3.65.1 with the Windows fixes, the fix tool, the guide, and the privacy script).
 
@@ -71,27 +69,27 @@ Nebula = the `ua` plugin (MCP tools, build agents, loops). It is not on a public
 5. Sign in to UAT with your own EDG work account in the browser it opens; accept the **privacy check** (turns model improvement off on your Claude account).
 6. After every `ua` update, or if tools show "Connection closed" or `/bin/bash: C:/...`: run `node "%USERPROFILE%\.unifyapps-solutions\windows-fix\nebula-fix.mjs"` and restart Claude once. Full steps and fixes: the `nebula-setup` skill ("set up Nebula").
 
-## Example prompts / أمثلة
+## Example prompts
 
-| عربي | English |
-|---|---|
-| "قارن صفحة My requests مع الفيغما" + link | "Compare the My requests screen with this Figma frame" |
-| "جرّب DTVC-123 عالموبايل وجهزلي الكومنت" | "Retest DTVC-123 on the phone and give me the Jira comment" |
-| "ما في موبايل، جرّب عالإيميوليتر" | "No phone here, test it on the emulator" |
-| "وصّل نيبولا على هاللابتوب" | "Set up Nebula on this laptop" |
-| "نشرت الموبايل، تأكد إنو كل شي تمام" | "I just published mobile, run the release check" |
-| "بدي اعمل APK جديد، شو رقم الإصدار؟" | "I need a new APK, which version number is free?" |
-| "التصليح مش مبين عند المختبرين" | "Testers can't see the fix on their phones" |
-| "صفحة الأدمن فيها فراغ أبيض، راجع كل الصفحات" | "There's a white gap on the admin portal, audit every page" |
-| "بدي اعمل أوتوميشن بيستقبل طلب ويرجع رد، كيف؟" | "Design an automation that receives a request and returns a result" |
-| "بدنا نسلّم الديمو، كيف نقسم الشغل وننشر؟" | "Plan the delivery waves and the publish gate for this demo" |
-| "نيبولا عم تتتبع شغلي؟ وقّفها" | "Does Nebula track my sessions? Switch it off" |
-| "سجل الميتنغ على الكونفلونس" + recap | "Add this meeting to Confluence" + recap |
-| "بدي مستند لـ DTV متل خطة التدريب، عربي وانجليزي" | "Write a DTV document like the training plan, in English and Arabic" |
-| "طلّع نسخة 1.2 من الدليل" | "Make version 1.2 of the user guide" |
-| "البلوك مبين بالبيلدر بس مش عالموبايل" | "This block shows in the builder but not on the phone" |
+| Example prompt |
+|---|
+| "Compare the My requests screen with this Figma frame" |
+| "Retest DTVC-123 on the phone and give me the Jira comment" |
+| "No phone here, test it on the emulator" |
+| "Set up Nebula on this laptop" |
+| "I just published mobile, run the release check" |
+| "I need a new APK, which version number is free?" |
+| "Testers can't see the fix on their phones" |
+| "There's a white gap on the admin portal, audit every page" |
+| "Design an automation that receives a request and returns a result" |
+| "Plan the delivery waves and the publish gate for this demo" |
+| "Does Nebula track my sessions? Switch it off" |
+| "Add this meeting to Confluence" + recap |
+| "Write a DTV document like the training plan, in English and Arabic" |
+| "Make version 1.2 of the user guide" |
+| "This block shows in the builder but not on the phone" |
 
-## Safety / الأمان
+## Safety
 - No passwords, keys, tokens, test accounts or ids in this pack. Keep yours in a local git-ignored `test_accounts.local.json`.
 - Production (`dtv.prod-ksa`) only on a direct ask from the lead.
 - Nebula install links carry a token: never paste it into chat; ask for a new one if it leaks.

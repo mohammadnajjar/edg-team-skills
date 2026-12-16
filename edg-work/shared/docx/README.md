@@ -65,7 +65,7 @@ Inline markup in every text: `**bold**`, `*italic*`, `[[fill-in]]` (printed `[fi
 
 ## Arabic and mixed documents
 
-- `lang: "ar"` makes everything RTL with Arabic labels (الشكل, صفحة X من Y, المحتويات). For a mixed document keep `lang: "en"` and use `dir: "auto"`, or `dir: "rtl"` on single blocks.
+- `lang: "ar"` makes everything RTL with Arabic labels for figure captions, page numbers and the contents heading. For a mixed document keep `lang: "en"` and use `dir: "auto"`, or `dir: "rtl"` on single blocks.
 - RTL paragraphs get `w:bidi`; their runs `w:rtl`; every run and style gets `w:rFonts w:cs="Calibri"` (no theme font, so Arabic never falls back to Times New Roman); RTL tables `w:bidiVisual`; RTL lists their own numbering with `bidi`.
 - Alignment values are logical: `left` means the start edge, so it mirrors in RTL.
 
