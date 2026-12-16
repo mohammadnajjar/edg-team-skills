@@ -1,4 +1,4 @@
-# EDG UnifyApps Team Skills (v2.2)
+# EDG UnifyApps Team Skills (v2.3)
 
 For EDG developers building **MyDV on UnifyApps**: build rules, matching Figma, testing on the phone and emulator, Nebula setup, publishing and releases. Internal to EDG.
 
@@ -18,6 +18,8 @@ For EDG developers building **MyDV on UnifyApps**: build rules, matching Figma, 
 | `unifyapps-build-notes` | Page, data-source and automation behaviours that cost us days; Nebula tools first, REST fallback second. |
 | `unifyapps-automations` | **New.** General automation design from the docs and Academy: triggers, Webhook vs Callable, logic, data pills, internal nodes, retry, rate limit, cache, logging, build routine, failure modes. |
 | `unifyapps-delivery` | **New.** Running a whole delivery with Nebula: waves of builders, the publish gate, signed-out probe, public code apps, plus lessons and platform facts from every EDG UnifyApps project. |
+| `golden-path-regression` | **New.** One fixed request through the entry automation after every redeploy, polled and diffed against an expected file (exit 0 pass, 1 logic regression, 2 error, 3 data blocks the run), with a precondition check and a dry-run-first reset of the rows the runs created. Generic diff: `scripts/golden_diff.mjs`. |
+| `figma-to-unifyapps-build` | **New.** Figma frames built into a UnifyApps web or admin app: shared shell module, path parameters, colours in one place, the list of what no-code blocks cannot match (agree it early), and the page-by-page walk that tests frame, data, actions, language, roles and console. |
 | `meeting-notes-confluence` | **New.** Meeting recap + transcript to a short Confluence meeting-note page in the DTV space (create or update, with checks). |
 | `dtv-client-docs` | **New.** DTV documents like the Admin Portal Training Plan v1.1: EN + AR spec templates, the real training plan as a worked example, the EDG Word builder, one build script for Word + PDF + page previews + leak check. |
 
@@ -26,8 +28,11 @@ For EDG developers building **MyDV on UnifyApps**: build rules, matching Figma, 
 | `mydv-tester` | Runs a ticket's test cases on the phone (emulator when no phone), or /preview; evidence per TC; returns pass/fail and the Jira comment. Read-only. |
 | `figma-parity-reviewer` | Compares one screen with its Figma frame (phone or emulator capture), returns the parity table and fix list. Never edits Figma or the app. |
 | `release-checker` | After a publish or build: saved == published, navigation complete, version unique, versionCode up, what changed. Read-only. |
+| `regression-runner` | **New.** Runs the project's golden-path regression on UAT after a redeploy and returns one verdict table with the evidence line. Resets are dry runs unless told to apply. |
 
-All three agents use the Nebula (`ua`) tools for reading when they are connected, and the browser otherwise.
+| `uat-walkthrough-tester` | **New.** Walks every page of a web or admin app on UAT against its Figma frame and acceptance criteria; one table with a screenshot per page. Read-only. |
+
+All five agents use the Nebula (`ua`) tools for reading when they are connected, and the browser otherwise.
 
 | Mod (optional) | What it does |
 |---|---|

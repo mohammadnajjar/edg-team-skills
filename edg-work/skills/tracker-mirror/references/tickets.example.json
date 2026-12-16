@@ -1,0 +1,31 @@
+{
+  "repo": "owner/project-repo",
+  "tracker_url": "https://your-site.atlassian.net/browse/",
+  "labels": {
+    "remaining": ["0e8a16", "Work still to do"],
+    "verify": ["1d76db", "Built: the team verifies the acceptance criteria"],
+    "blocked": ["b60205", "Waiting on something outside the team"],
+    "client-it": ["c2e0c6", "Waiting on the client's IT"],
+    "owner-a": ["5319e7", "Owner: person A"],
+    "owner-b": ["fbca04", "Owner: person B"],
+    "no-ticket": ["ededed", "No tracker ticket yet"]
+  },
+  "tickets": [
+    {
+      "key": "PROJ-95",
+      "id": "ENV-06",
+      "title": "Model access for the platform",
+      "labels": ["remaining", "blocked", "owner-a"],
+      "status": "Waits on the client's cloud account. Agents exist but are not published.",
+      "goal": "The agents run on the approved model.",
+      "acceptance": ["Connection exists on UAT.", "Agents switched to the approved model and published."]
+    },
+    {
+      "key": "",
+      "title": "Clean up test data before UAT",
+      "labels": ["remaining", "owner-b", "no-ticket"],
+      "status": "Test rows remain on UAT. Counters are used up.",
+      "acceptance": ["No test rows remain.", "Counters written in this issue."]
+    }
+  ]
+}

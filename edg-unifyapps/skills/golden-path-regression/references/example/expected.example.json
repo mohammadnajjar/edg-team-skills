@@ -1,0 +1,12 @@
+{
+  "name": "example golden path",
+  "checks": [
+    { "name": "request status", "path": "request.status", "equals": "ready" },
+    { "name": "option count", "path": "options", "length": 3 },
+    { "name": "option names in rank order", "path": "options[*].name", "equals": ["Bundle A", "Bundle B", "Bundle C"] },
+    { "name": "rank 1 price", "path": "options[0].price", "equals": 45 },
+    { "name": "rank 1 margin %", "path": "options[0].margin_pct", "approx": 64.22, "tolerance": 0.1 },
+    { "name": "rejected rule keys", "path": "rejects[*].rule_key", "sameSet": ["margin_floor"] },
+    { "name": "no unexpected rejects", "path": "strays", "empty": true }
+  ]
+}

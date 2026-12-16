@@ -1,0 +1,13 @@
+{
+  "request": { "request_id": "REQ-0001", "status": "ready" },
+  "options": [
+    { "name": "Bundle A", "price": 45, "margin_pct": 64.2 },
+    { "name": "Bundle B", "price": 28, "margin_pct": 63.04 },
+    { "name": "Bundle C", "price": 25, "margin_pct": 63.2 }
+  ],
+  "rejects": [
+    { "name": "Deep discount", "rule_key": "margin_floor" },
+    { "name": "Deep discount", "rule_key": "margin_floor" }
+  ],
+  "strays": []
+}
