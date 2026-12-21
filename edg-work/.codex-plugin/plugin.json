@@ -1,0 +1,15 @@
+{
+  "name": "edg-work",
+  "version": "1.1.0",
+  "description": "Easy Data Group work pack: RFP to proposal, client minutes of meeting, monthly Zoho timesheet from evidence, project source-of-truth, tracker mirror, teammate replies.",
+  "author": { "name": "Mohammad Najjar (EDG)" },
+  "license": "UNLICENSED",
+  "keywords": ["edg", "rfp", "proposal", "minutes", "timesheet", "docx"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "EDG Work",
+    "shortDescription": "RFP, proposals, minutes, timesheet",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"]
+  }
+}

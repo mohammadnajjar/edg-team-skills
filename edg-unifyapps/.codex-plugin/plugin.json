@@ -1,0 +1,15 @@
+{
+  "name": "edg-unifyapps",
+  "version": "2.3.0",
+  "description": "EDG developer pack for building, testing and releasing MyDV on UnifyApps: build rules, Figma parity, phone and emulator testing, Nebula setup, automation design, delivery playbook, DTV documents.",
+  "author": { "name": "Mohammad Najjar (EDG)" },
+  "license": "UNLICENSED",
+  "keywords": ["edg", "mydv", "unifyapps", "nebula", "figma", "testing", "release"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "EDG UnifyApps",
+    "shortDescription": "Build, test and release MyDV on UnifyApps",
+    "category": "Engineering",
+    "capabilities": ["Read", "Write"]
+  }
+}

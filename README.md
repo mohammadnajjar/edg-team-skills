@@ -1,6 +1,6 @@
 # EDG Team Skills (one pack)
 
-Everything the Easy Data Group team uses with Claude Code, in one folder. Internal to EDG.
+Everything the Easy Data Group team uses with Claude Code and Codex, in one folder. Internal to EDG.
 
 ## What's inside
 
@@ -30,6 +30,14 @@ Everything the Easy Data Group team uses with Claude Code, in one folder. Intern
 4. Restart Claude Code. Skills show as `edg-work:<skill>` and `edg-unifyapps:<skill>`.
 5. UnifyApps builders: set up Nebula from `kit\nebula-windows-kit.zip` (steps in `edg-unifyapps/README.md`, "Set up Nebula"). The installer switches Nebula's tracking off; then turn Nebula on only in your project folders.
 6. Update later: replace the folder, then `/plugin marketplace update edg-skills`.
+
+## Install in Codex
+
+Same skills, same files. Either:
+- Run `powershell -File codex\install.ps1` (links every skill into `~/.agents/skills`), or
+- `codex plugin marketplace add C:\Users\<you>\EDG_Team_Skills`, then install `edg-work` / `edg-unifyapps` (marketplace file: `.agents/plugins/marketplace.json`).
+
+Restart Codex. `AGENTS.md` explains how agent briefs map to Codex. The Claude Code install above is unchanged.
 
 **Needs:** Python 3 with `pip install python-docx pymupdf openpyxl pillow markdown`; Microsoft Word (PDF export). UnifyApps work also needs Node.js LTS, Git, Android platform-tools (`adb`), the Figma MCP, and your EDG work browser profile.
 
