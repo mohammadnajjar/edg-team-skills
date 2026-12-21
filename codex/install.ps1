@@ -13,8 +13,8 @@ foreach ($plugin in "edg-work", "edg-unifyapps") {
   }
 }
 # Custom agents
-$agents = Join-Path $env:USERPROFILE ".codexgents"
+$agents = Join-Path $env:USERPROFILE ".codex\agents"
 New-Item -ItemType Directory -Force $agents | Out-Null
-Copy-Item (Join-Path $root ".codexgents\*.toml") $agents -Force
+Copy-Item (Join-Path $root ".codex\agents\*.toml") $agents -Force
 Write-Host "copied agents to $agents"
 Write-Host "Done. Restart Codex."
