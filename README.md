@@ -34,7 +34,7 @@ Everything the Easy Data Group team uses with Claude Code and Codex, in one fold
 ## Install in Codex
 
 Same skills, same files. Either:
-- Run `powershell -File codex\install.ps1` (links every skill into `~/.agents/skills`), or
+- Run `powershell -File codex\install.ps1` (links every skill into `~/.agents/skills` and copies the 7 agents from `.codex/agents/` into `~/.codex/agents`), or
 - `codex plugin marketplace add C:\Users\<you>\EDG_Team_Skills`, then install `edg-work` / `edg-unifyapps` (marketplace file: `.agents/plugins/marketplace.json`).
 
 Restart Codex. `AGENTS.md` explains how agent briefs map to Codex. The Claude Code install above is unchanged.

@@ -1,4 +1,4 @@
-# Link every EDG skill into Codex's user skill folder (~/.agents/skills).
+# Link every EDG skill into ~/.agents/skills and copy the agents into ~/.codex/agents.
 # Run from anywhere:  powershell -File codex\install.ps1
 $root = Split-Path -Parent $PSScriptRoot
 $dest = Join-Path $env:USERPROFILE ".agents\skills"
@@ -12,4 +12,9 @@ foreach ($plugin in "edg-work", "edg-unifyapps") {
     Write-Host "linked $($_.Name)"
   }
 }
+# Custom agents
+$agents = Join-Path $env:USERPROFILE ".codexgents"
+New-Item -ItemType Directory -Force $agents | Out-Null
+Copy-Item (Join-Path $root ".codexgents\*.toml") $agents -Force
+Write-Host "copied agents to $agents"
 Write-Host "Done. Restart Codex."
